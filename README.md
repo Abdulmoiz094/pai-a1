@@ -2,8 +2,8 @@
 
 Programming for Artificial Intelligence | Fall 2026 | DHA Suffa University
 
-Student 1 name / ID: **[Enter your details]**  
-Student 2 name / ID: **[Enter partner details]**  
+Student 1 name / ID: **Abdul Moiz (CSD-241044)**  
+Student 2 name / ID: **Owais Soomro (CSD-241022)**  
 GitHub repository: **[Enter your repository link]**
 
 ## Part (a): Environment setup (Windows Command Prompt)
